@@ -513,6 +513,39 @@ a {
     border-radius: 6px;
 }
 
+/* ==========================================
+   FULLY CLICKABLE LARGE SERVICE CARDS
+   ========================================== */
+
+.service-card {
+    position: relative;
+}
+
+/* Full-card navigation link */
+
+.service-card-link {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: block;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* Accessible keyboard focus */
+
+.service-card-link:focus-visible {
+    outline: 3px solid var(--primary-color);
+    outline-offset: 3px;
+}
+
+/* Keep Request Quote above the full-card link */
+
+.service-content .service-quote-link {
+    position: relative;
+    z-index: 2;
+}
+
 .service-card:hover {
     transform: translateY(-8px);
     box-shadow: var(--shadow-md);
